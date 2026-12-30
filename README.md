@@ -20,6 +20,16 @@ This project will showcase my abilities in a basic assistant role, including tas
 
 ## Skills
 
+| ![Static Badge](https://img.shields.io/badge/Technical%20Skills-steelblue) | ![Static Badge](https://img.shields.io/badge/Soft%20Skills-9994C0) |
+|---|---|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+
+
 ## Steps
 
 ## Examples
