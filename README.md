@@ -1,3 +1,4 @@
+![Static Badge](https://img.shields.io/badge/In_Progress-lightgrey)  
 # Assistant Work
 
 - [Purpose](#purpose)
