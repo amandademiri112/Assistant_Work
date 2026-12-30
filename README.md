@@ -32,6 +32,6 @@ This project will showcase my abilities in a basic assistant role, including tas
 
 ## Steps
 
-## Examples
+## Previews
 
 ## Final Project
